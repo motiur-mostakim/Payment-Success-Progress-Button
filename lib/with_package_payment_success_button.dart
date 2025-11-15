@@ -10,7 +10,6 @@ class MyHoldButton extends StatefulWidget {
 }
 
 class _MyHoldButtonState extends State<MyHoldButton> {
-  double progress = 0.0;
 
   @override
   Widget build(BuildContext context) {
